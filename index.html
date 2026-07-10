@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mogesa Migrations</title>
+    <title>Mongesa Migrations</title>
     <style>
         /* ---------- COLOR VARIABLES ---------- */
         :root {
@@ -698,6 +698,125 @@
 
         .get-started-btn:hover .arrow {
             transform: translateX(6px);
+        }
+
+        /* ============================================================
+           PAYMENT SECTION - NEW!
+           ============================================================ */
+        .payment-section {
+            margin-top: 30px;
+            padding: 30px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: var(--border-radius);
+            border: 2px solid var(--secondary);
+            text-align: center;
+        }
+
+        .payment-section .payment-badge {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .payment-section .payment-header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .payment-section .payment-header .icon {
+            font-size: 2rem;
+        }
+
+        .payment-section .payment-header h3 {
+            color: var(--primary);
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        .payment-section .payment-description {
+            color: #3d4f6b;
+            font-size: 1.1rem;
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+
+        .payment-section .payment-description strong {
+            color: var(--secondary);
+        }
+
+        .payment-features {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        .payment-features span {
+            background: var(--bg);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .pay-btn {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.4s ease;
+            box-shadow: 0 4px 20px rgba(15, 157, 88, 0.4);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            max-width: 350px;
+        }
+
+        .pay-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .pay-btn:hover::before {
+            left: 100%;
+        }
+
+        .pay-btn:hover {
+            background: #0b7a45;
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 35px rgba(15, 157, 88, 0.5);
+        }
+
+        .pay-btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        .payment-secure {
+            font-size: 0.85rem;
+            color: #6b7d95;
+            margin-top: 10px;
         }
 
         /* ============================================================
@@ -1695,6 +1814,20 @@
             .rcic-details-grid {
                 grid-template-columns: 1fr;
             }
+
+            .payment-section {
+                padding: 20px;
+            }
+
+            .payment-section .payment-header h3 {
+                font-size: 1.2rem;
+            }
+
+            .pay-btn {
+                padding: 14px 30px;
+                font-size: 1rem;
+                max-width: 100%;
+            }
         }
 
         @media (max-width: 480px) {
@@ -1796,6 +1929,24 @@
             .rcic-detail-card {
                 padding: 20px 16px;
             }
+
+            .payment-section {
+                padding: 15px;
+            }
+
+            .payment-section .payment-header h3 {
+                font-size: 1rem;
+            }
+
+            .payment-features span {
+                font-size: 0.8rem;
+                padding: 5px 12px;
+            }
+
+            .pay-btn {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+            }
         }
     </style>
 </head>
@@ -1805,7 +1956,7 @@
     <header class="header" id="header">
         <div class="logo">
             <span class="logo-icon">🌍</span>
-            <h1>Mogesa <span>Migrations</span></h1>
+            <h1>Mongesa <span>Migrations</span></h1>
         </div>
 
         <nav>
@@ -1828,12 +1979,12 @@
     <div class="main-content">
 
         <!-- ==========================================================
-             CONSULTATION HERO - WITH YOUR IMAGE
+             CONSULTATION HERO
              ========================================================== -->
         <section class="consultation-hero animate-on-scroll" id="consultationHero">
             <div class="consultation-image slide-left">
                 <img 
-                    src="https://uploads.onecompiler.io/447n5hakp/1783532538854/Gemini_Generated_Image_jzcw9njzcw9njzcw.png" 
+                    src="https://imgsharehub.com/81caeyni" 
                     alt="Immigration consultation professional" 
                 />
             </div>
@@ -1852,13 +2003,8 @@
             </div>
         </section>
 
-        <div class="woman get" >
-            <img src="https://uploads.onecompiler.io/447n5hakp/1783533537740/Gemini_Generated_Image_z1z5rnz1z5rnz1z5.png" alt="Description of image" style="width: 100%; max-width: 800px; height: auto;">
-
-        </div>
-
         <!-- ==========================================================
-             SECTION 1: ELIGIBILITY ASSESSMENT - WITH SEMI-TRANSPARENT FORM
+             SECTION 1: ELIGIBILITY ASSESSMENT
              ========================================================== -->
         <div class="eligibility-wrapper animate-on-scroll" id="eligibility">
             <div class="eligibility-box">
@@ -1938,7 +2084,7 @@
         </div>
 
         <!-- ==========================================================
-             SECTION 2: WHY DO I NEED AN INTERVIEW?
+             SECTION 2: WHY DO I NEED AN INTERVIEW? + PAYMENT
              ========================================================== -->
         <section class="why-interview animate-on-scroll" id="whyInterview">
             <div class="section-header">
@@ -1994,6 +2140,37 @@
                     <span class="arrow">→</span>
                 </a>
             </div>
+
+            <!-- ==========================================================
+                 PAYMENT SECTION - INTEGRATED
+                 ========================================================== -->
+            <div class="payment-section" id="paymentSection">
+                <div class="payment-badge">💳 Secure Payment</div>
+                
+                <div class="payment-header">
+                    <span class="icon">💳</span>
+                    <h3>Book Your 30-Minute Consultation</h3>
+                </div>
+                
+                <p class="payment-description">
+                    Get expert guidance from our RCICs. Pay <strong>$49.99</strong> 
+                    for a personalized 30-minute eligibility interview.
+                </p>
+                
+                <div class="payment-features">
+                    <span>✅ Expert RCIC Consultation</span>
+                    <span>⏱️ 30-Minute Session</span>
+                    <span>🔒 100% Confidential</span>
+                </div>
+                
+                <button id="payWithFlutterwave" class="pay-btn">
+                    💳 Pay $49.99 & Book Now
+                </button>
+                
+                <p class="payment-secure">
+                    🔒 Secure payment powered by Flutterwave
+                </p>
+            </div>
         </section>
 
         <!-- ==========================================================
@@ -2035,7 +2212,7 @@
                 </p>
                 <a href="#" class="verify-btn" id="verifyBtn">
                     <span class="shield-icon">🛡️</span>
-                    Get Verify Mogesa Credentials
+                    Get Verify Mongesa Credentials
                     <span style="font-size: 1.2rem;">→</span>
                 </a>
             </div>
@@ -2274,9 +2451,9 @@
         <div class="footer-content">
             <div class="footer-brand">
                 <span class="brand-icon">🌍</span>
-                <span class="brand-name">Mogesa <span>Migrations</span></span>
+                <span class="brand-name">Mongesa <span>Migrations</span></span>
             </div>
-            <p>&copy; 2026 <strong>Mogesa Migrations</strong>. All Rights Reserved.</p>
+            <p>&copy; 2026 <strong>Mongesa Migrations</strong>. All Rights Reserved.</p>
             <p class="footer-tagline">🇨🇦 Your trusted partner for Canadian immigration</p>
             <div class="footer-social">
                 <a href="#">Facebook</a>
@@ -2846,7 +3023,256 @@
         });
 
         // ============================================================
-        // 4. SCROLL ANIMATIONS
+        // 4. PAYMENT INTEGRATION - CONNECTED TO BACKEND
+        // ============================================================
+
+        const API_BASE_URL = 'http://localhost:5000/api';
+
+        const payButton = document.getElementById('payWithFlutterwave');
+
+        if (payButton) {
+            payButton.addEventListener('click', async function(e) {
+                e.preventDefault();
+
+                // Get user info from the eligibility form
+                const fullName = document.getElementById('fullName').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const phoneNumber = document.getElementById('phoneNumber').value.trim();
+                const countryCode = document.getElementById('countryCode').value;
+
+                // Validate that user has filled in the form first
+                if (!fullName || !email || !phoneNumber) {
+                    alert('⚠️ Please fill in your details in the eligibility form above before proceeding with payment.');
+                    document.getElementById('eligibility').scrollIntoView({ behavior: 'smooth' });
+                    return;
+                }
+
+                // Validate email format
+                if (!email.includes('@') || !email.includes('.')) {
+                    alert('⚠️ Please enter a valid email address.');
+                    return;
+                }
+
+                // Validate phone number (must be 9 digits)
+                if (phoneNumber.length !== 9) {
+                    alert('⚠️ Please enter exactly 9 digits for your phone number.');
+                    return;
+                }
+
+                // Disable button and show loading state
+                payButton.disabled = true;
+                payButton.textContent = '⏳ Processing...';
+                payButton.style.opacity = '0.7';
+
+                try {
+                    // Initialize payment with backend
+                    const response = await fetch(`${API_BASE_URL}/payment/initialize`, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            fullName: fullName,
+                            email: email,
+                            phoneNumber: countryCode + phoneNumber,
+                            amount: 49.99,
+                            currency: 'USD'
+                        })
+                    });
+
+                    const data = await response.json();
+
+                    if (data.success) {
+                        // Redirect to Flutterwave payment page
+                        window.location.href = data.data.payment_link;
+                    } else {
+                        alert('❌ Payment initialization failed: ' + data.message);
+                        payButton.disabled = false;
+                        payButton.textContent = '💳 Pay $49.99 & Book Now';
+                        payButton.style.opacity = '1';
+                    }
+
+                } catch (error) {
+                    console.error('Payment error:', error);
+                    alert('❌ Failed to initialize payment. Please try again later.');
+                    payButton.disabled = false;
+                    payButton.textContent = '💳 Pay $49.99 & Book Now';
+                    payButton.style.opacity = '1';
+                }
+            });
+        }
+
+        // ============================================================
+        // 5. HANDLE PAYMENT CALLBACK
+        // ============================================================
+
+        function handlePaymentCallback() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const transactionId = urlParams.get('transaction_id');
+            const status = urlParams.get('status');
+            const txRef = urlParams.get('tx_ref');
+
+            if (transactionId && status) {
+                verifyPayment(transactionId);
+            }
+        }
+
+        async function verifyPayment(transactionId) {
+            try {
+                const response = await fetch(`${API_BASE_URL}/payment/verify/${transactionId}`);
+                const data = await response.json();
+
+                if (data.success) {
+                    showSuccessModal(data.data);
+                } else {
+                    showErrorModal(data.message);
+                }
+            } catch (error) {
+                console.error('Verification error:', error);
+                showErrorModal('Failed to verify payment. Please contact support.');
+            }
+        }
+
+        // ============================================================
+        // 6. SUCCESS / ERROR MODALS
+        // ============================================================
+
+        function showSuccessModal(paymentData) {
+            const modal = document.createElement('div');
+            modal.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(0,0,0,0.6);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 9999;
+                animation: fadeIn 0.3s ease;
+            `;
+
+            modal.innerHTML = `
+                <div style="
+                    background: white;
+                    padding: 40px;
+                    border-radius: 16px;
+                    max-width: 500px;
+                    width: 90%;
+                    text-align: center;
+                    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+                    animation: slideUp 0.4s ease;
+                ">
+                    <span style="font-size: 4rem;">🎉</span>
+                    <h2 style="color: var(--secondary); margin: 15px 0 10px;">Payment Successful!</h2>
+                    <p style="color: #3d4f6b; font-size: 1.1rem; line-height: 1.6;">
+                        Thank you! Your 30-minute eligibility interview has been booked.
+                        You will receive a confirmation email shortly.
+                    </p>
+                    <div style="background: var(--bg); padding: 15px; border-radius: 10px; margin: 20px 0; text-align: left;">
+                        <p style="margin: 5px 0;"><strong>Transaction ID:</strong> ${paymentData.transaction_id || 'N/A'}</p>
+                        <p style="margin: 5px 0;"><strong>Amount:</strong> $${paymentData.amount || '49.99'} ${paymentData.currency || 'USD'}</p>
+                        <p style="margin: 5px 0;"><strong>Status:</strong> ✅ Confirmed</p>
+                    </div>
+                    <button onclick="this.closest('div[style]').parentElement.remove()" style="
+                        background: var(--secondary);
+                        color: white;
+                        border: none;
+                        padding: 14px 40px;
+                        border-radius: 50px;
+                        font-size: 1.1rem;
+                        font-weight: 700;
+                        cursor: pointer;
+                        transition: 0.3s ease;
+                    ">
+                        Continue to Website
+                    </button>
+                    <p style="font-size: 0.85rem; color: #6b7d95; margin-top: 15px;">
+                        📧 A confirmation email has been sent to your registered email
+                    </p>
+                </div>
+            `;
+
+            document.body.appendChild(modal);
+        }
+
+        function showErrorModal(message) {
+            const modal = document.createElement('div');
+            modal.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(0,0,0,0.6);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 9999;
+                animation: fadeIn 0.3s ease;
+            `;
+
+            modal.innerHTML = `
+                <div style="
+                    background: white;
+                    padding: 40px;
+                    border-radius: 16px;
+                    max-width: 500px;
+                    width: 90%;
+                    text-align: center;
+                    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+                    animation: slideUp 0.4s ease;
+                ">
+                    <span style="font-size: 4rem;">❌</span>
+                    <h2 style="color: #e74c3c; margin: 15px 0 10px;">Payment Failed</h2>
+                    <p style="color: #3d4f6b; font-size: 1.1rem; line-height: 1.6;">
+                        ${message || 'There was an issue processing your payment. Please try again.'}
+                    </p>
+                    <button onclick="this.closest('div[style]').parentElement.remove()" style="
+                        background: var(--primary);
+                        color: white;
+                        border: none;
+                        padding: 14px 40px;
+                        border-radius: 50px;
+                        font-size: 1.1rem;
+                        font-weight: 700;
+                        cursor: pointer;
+                        transition: 0.3s ease;
+                        margin-top: 15px;
+                    ">
+                        Try Again
+                    </button>
+                </div>
+            `;
+
+            document.body.appendChild(modal);
+        }
+
+        // Add animation styles for modals if they don't exist
+        if (!document.getElementById('modalStyles')) {
+            const modalStyles = document.createElement('style');
+            modalStyles.id = 'modalStyles';
+            modalStyles.textContent = `
+                @keyframes fadeIn {
+                    from { opacity: 0; }
+                    to { opacity: 1; }
+                }
+                @keyframes slideUp {
+                    from { transform: translateY(30px); opacity: 0; }
+                    to { transform: translateY(0); opacity: 1; }
+                }
+            `;
+            document.head.appendChild(modalStyles);
+        }
+
+        // Handle callback on page load
+        if (window.location.pathname.includes('payment-callback')) {
+            handlePaymentCallback();
+        }
+
+        // ============================================================
+        // 7. SCROLL ANIMATIONS
         // ============================================================
 
         const animatedElements = document.querySelectorAll('.animate-on-scroll, .slide-left, .slide-right, .scale-up, .stagger-children');
@@ -2869,7 +3295,7 @@
         });
 
         // ============================================================
-        // 5. HEADER SCROLL EFFECT
+        // 8. HEADER SCROLL EFFECT
         // ============================================================
 
         const header = document.getElementById('header');
@@ -2887,7 +3313,7 @@
             lastScroll = currentScroll;
         });
 
-        console.log('✅ Mongesa Migrations website loaded successfully!');
+        console.log('✅ Mongesa Migrations website loaded successfully with payment integration!');
     </script>
 
 </body>
